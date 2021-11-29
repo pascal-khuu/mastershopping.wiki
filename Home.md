@@ -19,3 +19,12 @@ Client: un rôle qui permet à un client inscrit dans mon application web permet
 
 ## Identifier les principales fonctionnalités
 A ajouter dans le "dashboard" du repository.
+Créer un compte
+Se connecter en tant qu'administrateur
+Se connecter en tant que client
+Ajouter un produit dans le panier
+S'inscrire 
+Réinitialiser le mot de passe
+Valider le choix du produit
+Réaliser un achat du produit 
+
