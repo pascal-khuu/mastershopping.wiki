@@ -24,9 +24,9 @@ A ajouter dans le "dashboard" du repository. <br/>
 Créer un compte <br/>
 Se connecter en tant qu'administrateur <br/>
 Se connecter en tant que client <br/>
-Ajouter un produit dans le panier <br/>
 S'inscrire  <br/>
 Réinitialiser le mot de passe <br/>
+Ajouter un produit dans le panier <br/>
 Valider le choix du produit <br/>
 Réaliser un achat du produit <br/>
 
