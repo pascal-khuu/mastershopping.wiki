@@ -18,13 +18,15 @@ Visiteur: un rôle qui permet à un client anonyme de naviguer pour la première
 Client: un rôle qui permet à un client inscrit dans mon application web permettant d'ajouter les produits de vêtements voulues dans un panier avant l'achat puis valider l'achat de ces produits de vêtements puis réaliser un achat de ces produits via mon application web.
 
 ## Identifier les principales fonctionnalités
-A ajouter dans le "dashboard" du repository.
-Créer un compte
-Se connecter en tant qu'administrateur
-Se connecter en tant que client
-Ajouter un produit dans le panier
-S'inscrire 
-Réinitialiser le mot de passe
-Valider le choix du produit
-Réaliser un achat du produit 
+
+A ajouter dans le "dashboard" du repository. <br/>
+
+Créer un compte <br/>
+Se connecter en tant qu'administrateur <br/>
+Se connecter en tant que client <br/>
+Ajouter un produit dans le panier <br/>
+S'inscrire  <br/>
+Réinitialiser le mot de passe <br/>
+Valider le choix du produit <br/>
+Réaliser un achat du produit <br/>
 
