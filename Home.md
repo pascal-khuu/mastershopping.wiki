@@ -1,14 +1,21 @@
 # Wiki de mon projet chef d'oeuvre
 
 ## Pitch du projet
+
 Quoi (problème) pour qui (utilisateurs) comment (solution).
-Je développerai une application web permettant aux clients de toute âge d'acheter plusieurs vêtements en ligne via cette application en ajoutant des articles.
+
+Je développerai une application web permettant aux clients de toute âge d'acheter un à plusieurs vêtements en ligne. Cette application permettra  aux utilisateurs d'ajouter dans le panier les vêtements que nous souhaitons acheter. Il y aura ensuite la validation  du choix des vêtements. A la fin, après la validation, le client réalisera un achat en ligne des vêtements choisis. L'administrateur ajoutera des produits de vêtements à vendre pour mon application web, il pourra aussi supprimer un produit de vêtement qui n'est plus sur le marché de vêtements.
+
 Quoi (besoins) pour qui (rôles) comment (réponse aux besoins).
 Objectif : résumer tout ça en quelques phrases synthétiques (4/5 phrases).
 
 ## Les utilisateurs de mon application
 Détailler le "qui", les rôles, qui fait quoi dans mon application
+
 Administrateur: un rôle qui permet de tout faire dans l'application, comme éditer, modifier, supprimer n'importe quelles données.
+Visiteur: un rôle qui permet à un client anonyme de naviguer pour la première fois dans l'application web.
+
+Client: un rôle qui permet à un client inscrit dans mon application web permettant d'ajouter les produits de vêtements voulues dans un panier avant l'achat puis valider l'achat de ces produits de vêtements puis réaliser un achat de ces produits via mon application web.
 
 ## Identifier les principales fonctionnalités
 A ajouter dans le "dashboard" du repository.
