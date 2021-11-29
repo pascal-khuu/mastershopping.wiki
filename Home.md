@@ -13,6 +13,7 @@ Objectif : résumer tout ça en quelques phrases synthétiques (4/5 phrases).
 Détailler le "qui", les rôles, qui fait quoi dans mon application
 
 Administrateur: un rôle qui permet de tout faire dans l'application, comme éditer, modifier, supprimer n'importe quelles données.
+
 Visiteur: un rôle qui permet à un client anonyme de naviguer pour la première fois dans l'application web.
 
 Client: un rôle qui permet à un client inscrit dans mon application web permettant d'ajouter les produits de vêtements voulues dans un panier avant l'achat puis valider l'achat de ces produits de vêtements puis réaliser un achat de ces produits via mon application web.
