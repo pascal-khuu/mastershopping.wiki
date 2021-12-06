@@ -28,9 +28,9 @@ En tant que client, se connecter  <br/>
 Réinitialiser le mot de passe <br/>
 En tant qu'administrateur, ajouter un produit vendu  <br/>
 En tant qu'administrateur, supprimer un produit vendu  <br/>
-En tant qu'utilisateur, ajouter un produit dans le panier  <br/>
-Valider le choix du produit <br/>
-Réaliser un achat du produit <br/>
+En tant qu'utilisateur, ajouter un vêtement dans le panier  <br/>
+En tant qu'utilisateur, valider le choix du vêtement<br/>
+En tant qu'utilisateur, réaliser un achat du vêtement<br/>
 En tant qu'utilisateur, consulter son historique des achats de vêtement dans mon application web   <br/>
 En tant qu'utilisateur, rechercher un vêtement par des filtres <br/>
 Notifier qu'un produit n'est plus disponible </br>
