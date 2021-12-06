@@ -14,7 +14,7 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application
 
 Administrateur: un rôle qui permet de tout faire dans l'application, comme éditer, modifier, supprimer n'importe quelles données.
 
-Visiteur: un rôle qui permet à un utilisateur anonyme de naviguer pour la première fois dans l'application web.
+Visiteur: un rôle qui permet à un client anonyme de naviguer pour la première fois dans l'application web.
 
 Utilisateur: un rôle après l'inscription qui permet à un utilisateur dans mon application web permettant d'ajouter les produits de vêtements voulues dans un panier avant l'achat puis valider l'achat de ces produits de vêtements puis réaliser un achat de ces produits via mon application web.
 
