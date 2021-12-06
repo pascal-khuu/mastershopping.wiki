@@ -33,7 +33,7 @@ Ajouter un produit dans le panier en tant qu'utilisateur <br/>
 Valider le choix du produit <br/>
 Réaliser un achat du produit <br/>
 Historiser les achats  en tant qu'utilisateur <br/>
-Recherche le vêtement par des filtres en tant qu'utilisateur </br>
+Recherche le vêtement par des filtres en tant qu'utilisateur <br/>
 Notifier qu'un produit n'est plus disponible </br>
 
 
