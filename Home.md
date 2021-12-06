@@ -27,8 +27,8 @@ Se connecter en tant qu'administrateur <br/>
 Se connecter en tant que client <br/>
 S'inscrire  <br/>
 Réinitialiser le mot de passe <br/>
-Ajouter un produit vendu en tant qu'administrateur </br>
-Supprimer un produit vendu en tant qu'administrateur </br>
+Ajouter un produit vendu en tant qu'administrateur <br/>
+Supprimer un produit vendu en tant qu'administrateur <br/>
 Valider le choix du produit <br/>
 Réaliser un achat du produit <br/>
 Historiser les achats  en tant qu'utilisateur <br/>
