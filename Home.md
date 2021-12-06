@@ -16,9 +16,9 @@ Administrateur: un rôle qui permet de tout faire dans l'application, comme édi
 
 Visiteur: un rôle qui permet à un client anonyme de naviguer pour la première fois dans l'application web.
 
-Client: un rôle après l'inscription qui permet à un utilisateur dans mon application web permettant d'ajouter les produits de vêtements voulues dans un panier avant l'achat puis valider l'achat de ces produits de vêtements puis réaliser un achat de ces produits via mon application web.
+Utilisateur: un rôle après l'inscription qui permet à un utilisateur dans mon application web d'ajouter les produits de vêtements voulues dans un panier avant l'achat puis valider l'achat de ces produits de vêtements puis réaliser un achat de ces produits via mon application web.
 
-/*Client: un rôle qui est attribué à un utilisateur qui a déjà effectué un achat de vêtement en ligne et qui a les mêmes caractéristiques que l'utilisateur.*/
+Client: un rôle qui est attribué à un utilisateur qui a déjà effectué un achat de vêtement en ligne de mon application web et qui a les mêmes caractéristiques que l'utilisateur.
 
 ## Identifier les principales fonctionnalités
 
@@ -33,7 +33,7 @@ En tant qu'administrateur, supprimer un produit vendu  <br/>
 En tant qu'utilisateur, ajouter un vêtement dans le panier  <br/>
 En tant qu'utilisateur, valider le choix du vêtement<br/>
 En tant qu'utilisateur, réaliser un achat du vêtement<br/>
-En tant qu'utilisateur, consulter son historique des achats de vêtement dans mon application web   <br/>
+En tant que client, consulter son historique des achats de vêtement dans mon application web   <br/>
 En tant qu'utilisateur, rechercher un vêtement par des filtres <br/>
 Notifier qu'un produit n'est plus disponible </br>
 
