@@ -29,10 +29,10 @@ S'inscrire  <br/>
 Réinitialiser le mot de passe <br/>
 Ajouter un produit vendu en tant qu'administrateur <br/>
 Supprimer un produit vendu en tant qu'administrateur <br/>
+Ajouter un produit dans le panier en tant qu'utilisateur <br/>
 Valider le choix du produit <br/>
 Réaliser un achat du produit <br/>
 Historiser les achats  en tant qu'utilisateur <br/>
-Ajouter un produit dans le panier en tant qu'utilisateur <br/>
 Recherche le vêtement avec ses caractéristiques  en tant qu'utilisateur </br>
 
 Notifier qu'un produit n'est plus disponible </br>
