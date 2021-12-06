@@ -30,4 +30,6 @@ Réinitialiser le mot de passe <br/>
 Ajouter un produit dans le panier <br/>
 Valider le choix du produit <br/>
 Réaliser un achat du produit <br/>
+Historiser les achats de l'utilisateur <br/>
+Recherche le vêtement avec ses caractéristiques </br>
 
