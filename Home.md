@@ -26,7 +26,7 @@ A ajouter dans le "dashboard" du repository. <br/>
 
 En tant que visiteur, s'inscrire en créant un compte utilisateur <br/>
 En tant qu'administrateur, se connecter  <br/>
-En tant que client, se connecter  <br/>
+En tant qu'utilisateur, se connecter  <br/>
 Réinitialiser le mot de passe <br/>
 En tant qu'administrateur, ajouter un produit vendu  <br/>
 En tant qu'administrateur, supprimer un produit vendu  <br/>
