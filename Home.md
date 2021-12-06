@@ -22,7 +22,7 @@ Client: un rôle qui permet à un client inscrit dans mon application web permet
 
 A ajouter dans le "dashboard" du repository. <br/>
 
-En tant que visiteur, s'inscrire en créant un compte utilisateur
+En tant que visiteur, s'inscrire en créant un compte utilisateur <br/>
 En tant qu'administrateur, se connecter  <br/>
 En tant que client, se connecter  <br/>
 Réinitialiser le mot de passe <br/>
