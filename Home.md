@@ -27,13 +27,13 @@ Se connecter en tant qu'administrateur <br/>
 Se connecter en tant que client <br/>
 S'inscrire  <br/>
 Réinitialiser le mot de passe <br/>
-
+Ajouter un produit vendu en tant qu'administrateur </br>
+Supprimer un produit vendu en tant qu'administrateur </br>
 Valider le choix du produit <br/>
 Réaliser un achat du produit <br/>
 Historiser les achats  en tant qu'utilisateur <br/>
 Ajouter un produit dans le panier en tant qu'utilisateur <br/>
 Recherche le vêtement avec ses caractéristiques  en tant qu'utilisateur </br>
-Ajouter un produit vendu en tant qu'administrateur </br>
-Supprimer un produit vendu en tant qu'administrateur </br>
+
 Notifier qu'un produit n'est plus disponible </br>
 
