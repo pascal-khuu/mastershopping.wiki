@@ -31,8 +31,8 @@ En tant qu'utilisateur, consulter l'historique du panier <br/>
 En tant qu'utilisateur, choisir le vêtement<br/>
 En tant qu'utilisateur, réaliser un achat du vêtement<br/>
 En tant que client, consulter son historique des achats de vêtement dans mon application web   <br/>
-En tant qu'utilisateur, rechercher un vêtement par des filtres <br/>
-Notifier qu'un produit n'est plus disponible </br>
+
+
 
 ## Autres fonctionnalités en tant qu'administrateur
 En tant qu'administrateur, se connecter  <br/>
