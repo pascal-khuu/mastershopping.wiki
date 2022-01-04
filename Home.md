@@ -23,18 +23,19 @@ Client: un rôle qui est attribué à un utilisateur qui a déjà effectué un a
 ## Identifier les principales fonctionnalités
 
 A ajouter dans le "dashboard" du repository. <br/>
-
 En tant que visiteur, s'inscrire en créant un compte utilisateur <br/>
-En tant qu'administrateur, se connecter  <br/>
 En tant qu'utilisateur, se connecter  <br/>
 Réinitialiser le mot de passe <br/>
-En tant qu'administrateur, ajouter un produit vendu  <br/>
-En tant qu'administrateur, supprimer un produit vendu  <br/>
 En tant qu'utilisateur, ajouter un vêtement dans le panier  <br/>
 En tant qu'utilisateur, valider le choix du vêtement<br/>
 En tant qu'utilisateur, réaliser un achat du vêtement<br/>
 En tant que client, consulter son historique des achats de vêtement dans mon application web   <br/>
 En tant qu'utilisateur, rechercher un vêtement par des filtres <br/>
 Notifier qu'un produit n'est plus disponible </br>
+
+## Autres fonctionnalités en tant qu'administrateur
+En tant qu'administrateur, se connecter  <br/>
+En tant qu'administrateur, ajouter un produit vendu  <br/>
+En tant qu'administrateur, supprimer un produit vendu  <br/>
 
 
