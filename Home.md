@@ -35,7 +35,7 @@ En tant que client, consulter son historique des achats de vêtement dans mon ap
 
 
 ## Autres fonctionnalités en tant qu'administrateur
-En tant qu'administrateur, s'inscrire en tant qu'administrateur <br>
+En tant qu'administrateur, s'inscrire en créant un compte administrateur <br>
 En tant qu'administrateur, se connecter  <br>
 En tant qu'administrateur, ajouter un produit vendu  <br>
 En tant qu'administrateur, supprimer un produit vendu  <br>
