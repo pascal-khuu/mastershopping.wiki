@@ -1,6 +1,6 @@
 # Wiki de mon projet chef d'oeuvre
 
-## Pitch du projet
+## Résumé du projet
 
 Quoi (problème) pour qui (utilisateurs) comment (solution).
 
