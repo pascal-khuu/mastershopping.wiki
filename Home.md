@@ -9,6 +9,9 @@ Je développerai une application web permettant aux clients de toute âge d'ache
 Quoi (besoins) pour qui (rôles) comment (réponse aux besoins)
 Objectif : résumer tout ça en quelques phrases synthétiques (4/5 phrases).
 
+##Benchmark
+S'inspire de l'existant , vente en ligne de produits e-commerce mais seulement dans mon application web les vêtements de toutes marques sont vendus en ligne avec des caractéristiques précises.
+
 ## Les utilisateurs de mon application
 Détailler le "qui", les rôles, qui fait quoi dans mon application
 
@@ -39,5 +42,27 @@ En tant qu'administrateur, s'inscrire en créant un compte administrateur <br>
 En tant qu'administrateur, se connecter  <br>
 En tant qu'administrateur, ajouter un produit vendu  <br>
 En tant qu'administrateur, supprimer un produit vendu  <br>
+
+## Cas d'utilisation
+Diagramme UML à produire. Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+c'est quoi un cas d'utilisation
+
+##Zoning
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+
+##Wireframes
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+
+## Site Map
+Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir... Représentation graphique de l'ensemble des écrans de l'application avec une indication du parcours de l'utilisateur d'un écran à l'autre. Autre représentations du site map ! fichier XML, plan du site.
+
+## Charte graphique
+Typographie : choix des polices avec leurs variantes (italique, gras, +/- gras)
+Codes couleurs : ne pas choisir trop de couleur, et en rapport avec le public
+Contraste, accessibilité...
+Iconographie : icones, images (Creative Commons, libres de droits)
+
+
+
 
 
