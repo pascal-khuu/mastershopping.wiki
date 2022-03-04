@@ -47,10 +47,10 @@ En tant qu'administrateur, supprimer un produit vendu  <br>
 Diagramme UML à produire. Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 c'est quoi un cas d'utilisation
 
-##Zoning
+## Zoning
 Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 
-##Wireframes
+## Wireframes
 Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 
 ## Site Map
