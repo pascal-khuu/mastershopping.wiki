@@ -9,8 +9,14 @@ Je développerai une application web permettant aux clients de toute âge d'ache
 Quoi (besoins) pour qui (rôles) comment (réponse aux besoins)
 Objectif : résumer tout ça en quelques phrases synthétiques (4/5 phrases).
 
-##Benchmark
-S'inspire de l'existant , vente en ligne de produits e-commerce mais seulement dans mon application web les vêtements de toutes marques sont vendus en ligne avec des caractéristiques précises.
+## Benchmark
+S'inspire de l'existant , vente en ligne de produits e-commerce mais seulement dans mon application web , vente des vêtements de toutes marques sont réalisés  avec des caractéristiques précises. <br>
+Plusieurs e-commerce existent déjà sur le marché comme Amazone, eBay, ...<br> 
+Ces e-commerce vendent en ligne des produits (électronique, électroménager, ...) et ont les caractéristiques communes à mon application comme le panier d'achat, la consultation des produits , le nombre de quantités de produits et les caractéristiques des produits. <br>
+
+Mon application web vend des vêtements en ligne et non toute sorte de produits en général. <br>
+
+Enfin, pour acheter un vêtement dans mon application web, il est nécessaire d'avoir crée un compte, ce qui permet d'en faire un suivi,  où un achat sans création de compte est possible dans certains autres sites.
 
 ## Les utilisateurs de mon application
 Détailler le "qui", les rôles, qui fait quoi dans mon application
