@@ -31,23 +31,23 @@ Client: un rôle qui est attribué à un utilisateur qui a déjà effectué un a
 
 ## Identifier les principales fonctionnalités
 
-A ajouter dans le "dashboard" du repository. <br/>
-En tant que visiteur, s'inscrire en créant un compte utilisateur <br/>
-En tant qu'utilisateur, se connecter  <br/>
-Réinitialiser le mot de passe <br/>
-En tant qu'utilisateur, choisir le vêtement<br/>
-En tant qu'utilisateur, ajouter un vêtement dans le panier  <br/>
-En tant qu'utilisateur, consulter l'historique du panier <br/>
-En tant qu'utilisateur, réaliser un achat du vêtement<br/>
-En tant que client, consulter son historique des achats de vêtement dans mon application web   <br/>
+A ajouter dans le "dashboard" du repository. <br>
+En tant que visiteur, je peux créer un compte utilisateur afin de pouvoir acheter des vêtements <br>
+En tant qu'utilisateur, je peux me connecter à mon compte afin de pouvoir consulter mon compte  <br>
+En tant qu'utilisateur, réinitialiser le mot de passe afin de définir un nouveau mot de passe <br>
+En tant qu'utilisateur, choisir un vêtement afin de l'ajouter dans le panier<br>
+En tant qu'utilisateur , ajouter un vêtement dans le panier afin de sauvegarder la liste des vêtements à acheter  <br>
+En tant qu'utilisateur, consulter l'historique du panier afin de visualiser la liste de vêtements dans le panier  <br>
+En tant qu'utilisateur,  effectuer un achat de vêtement du site afin de le réaliser<br/>
+En tant que client, consulter son historique d'achat afin de consulter les achats réalisé de vêtements   <br/>
 
 
 
 ## Autres fonctionnalités en tant qu'administrateur
-En tant qu'administrateur, s'inscrire en créant un compte administrateur <br>
-En tant qu'administrateur, se connecter  <br>
-En tant qu'administrateur, ajouter un produit vendu  <br>
-En tant qu'administrateur, supprimer un produit vendu  <br>
+En tant qu'administrateur, s'inscrire en créant un compte administrateur afin de devenir administrateur de mon application web <br>
+En tant qu'administrateur, je peux me connecter à mon compte afin de pouvoir gèrer les comptes utilisateurs  <br>
+En tant qu'administrateur, ajouter un vêtement vendu  afin de vendre le vêtement <br>
+En tant qu'administrateur, supprimer un vêtement en vente afin de retirer le vêtement  <br>
 
 ## Cas d'utilisation
 Diagramme UML à produire. Pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
