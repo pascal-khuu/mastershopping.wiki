@@ -37,6 +37,7 @@ En tant qu'utilisateur, je peux me connecter à mon compte afin de pouvoir consu
 En tant qu'utilisateur, réinitialiser le mot de passe afin de définir un nouveau mot de passe <br>
 En tant qu'utilisateur, choisir un vêtement afin de le consulter<br>
 En tant qu'utilisateur , ajouter un vêtement dans le panier afin de sauvegarder la liste des vêtements à acheter  <br>
+En tant qu'utilisateur, rechercher un vêtement <br>
 En tant qu'utilisateur, consulter l'historique du panier afin de visualiser la liste de vêtements dans le panier  <br>
 En tant qu'utilisateur,  effectuer un achat de vêtement du site afin de le réaliser<br/>
 En tant que client, consulter son historique d'achat afin de consulter les achats réalisé de vêtements   <br/>
